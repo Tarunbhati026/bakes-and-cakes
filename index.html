@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakes and Cakes - Faridabad</title>
+  <meta name="description" content="Custom cakes, cookies, breads, pastries and sandwiches in Faridabad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">Bakes and Cakes</a>
+      <ul class="nav-links">
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#occasions">Occasions</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- hero -->
+    <section id="home" class="hero container">
+      <div class="hero-text">
+        <h1>Baked fresh. Made yours.</h1>
+        <p>Cakes, cookies, breads, pastries and sandwiches from our oven in Faridabad. Tell us the occasion and we will bake something that fits it.</p>
+        <a href="#order" class="btn">Plan my order</a>
+        <a href="#menu" class="btn btn-outline">See the menu</a>
+        <p class="open-status" id="openStatus">Open daily, 9 am to 9 pm</p>
+      </div>
+
+      <!-- cake drawn with css -->
+      <div class="cake">
+        <div class="layer layer-bottom"></div>
+        <div class="layer layer-middle"></div>
+        <div class="layer layer-top"></div>
+        <div class="cherry"></div>
+      </div>
+    </section>
+
+    <!-- menu -->
+    <section id="menu" class="container">
+      <h2>What is baking today</h2>
+      <p class="intro">Everything is made in small batches. Ask us about eggless options on any cake or pastry.</p>
+      <div class="filter-buttons" id="filterButtons"></div>
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- occasions -->
+    <section id="occasions" class="colored">
+      <div class="container">
+        <h2>Cakes for the days that matter</h2>
+        <p class="intro">Whatever the guest list, we plan the size, flavour and design with you.</p>
+        <div class="occasion-grid">
+          <div class="box">
+            <h3>Weddings</h3>
+            <p>Multi-tier cakes, engagement and sangeet dessert tables, cupcake towers. Book at least 2 weeks ahead.</p>
+          </div>
+          <div class="box">
+            <h3>Birthdays</h3>
+            <p>Photo cakes, theme cakes and number cakes for kids and grown-ups.</p>
+          </div>
+          <div class="box">
+            <h3>Office orders</h3>
+            <p>Sandwich platters, snack boxes and celebration cakes delivered on time.</p>
+          </div>
+          <div class="box">
+            <h3>Parties</h3>
+            <p>Kitty parties, baby showers and anniversaries. Mix cupcakes, cookies and pastries in one box.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- order form -->
+    <section id="order" class="container">
+      <h2>Tell us what you need</h2>
+      <p class="intro">Fill this in and it opens WhatsApp with your message ready to send. We reply with a quote.</p>
+
+      <form id="orderForm">
+        <div class="form-row">
+          <label>Your name
+            <input type="text" id="name" required>
+          </label>
+          <label>Phone number
+            <input type="tel" id="phone" required>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>What are you ordering?
+            <select id="orderType" required>
+              <option value="">Choose one</option>
+              <option>Birthday cake</option>
+              <option>Wedding or engagement cake</option>
+              <option>Office order</option>
+              <option>Party or event booking</option>
+              <option>Cookies, pastries or bread</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Date needed
+            <input type="date" id="date" required>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>Flavour
+            <select id="flavour">
+              <option>Chocolate truffle</option>
+              <option>Vanilla</option>
+              <option>Butterscotch</option>
+              <option>Red velvet</option>
+              <option>Black forest</option>
+              <option>Pineapple</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Weight or servings
+            <input type="text" id="size" placeholder="e.g. 1 kg or 30 people">
+          </label>
+        </div>
+
+        <label>Eggless?
+          <select id="egg">
+            <option>Egg is fine</option>
+            <option>Eggless only</option>
+          </select>
+        </label>
+
+        <label>Design ideas, message on cake, delivery area
+          <textarea id="notes"></textarea>
+        </label>
+
+        <div>
+          <button type="submit" class="btn">Send on WhatsApp</button>
+          <a href="mailto:bakesandcakes@gmail.com" class="btn btn-outline">Email instead</a>
+        </div>
+        <p id="formMessage"></p>
+      </form>
+    </section>
+
+    <!-- how it works -->
+    <section class="colored">
+      <div class="container">
+        <h2>How an order works</h2>
+        <ol class="steps">
+          <li><strong>Message us</strong> Share the date, size and idea.</li>
+          <li><strong>Get a quote</strong> We confirm design, flavour and price.</li>
+          <li><strong>Pay an advance</strong> This books your date.</li>
+          <li><strong>Pick up or delivery</strong> Fresh on the day you need it.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- about + reviews -->
+    <section id="about" class="container">
+      <h2>A neighbourhood bakery for your big days</h2>
+      <p class="intro">Bakes and Cakes is a Faridabad bakery built around one idea: the cake should look like your plan and taste like home. We bake daily and take custom requests seriously.</p>
+
+      <div class="review-grid">
+        <blockquote>
+          "The cake looked exactly like the sketch I sent. Everyone at the party asked where it was from."
+          <cite>Aditya Sharma</cite>
+        </blockquote>
+        <blockquote>
+          "Our office order arrived early and the sandwiches were still fresh."
+          <cite>Rahul Deshwal</cite>
+        </blockquote>
+        <blockquote>
+          "They handled our engagement dessert table without any stress."
+          <cite>Yash Kashyap</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="colored">
+      <div class="container contact-grid">
+        <div>
+          <h2>Visit or message us</h2>
+          <ul>
+            <li><strong>Location:</strong> Faridabad, Haryana</li>
+            <li><strong>Hours:</strong> Every day, 9 am to 9 pm</li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/919205081441">+91 92050 81441</a></li>
+            <li><strong>Email:</strong> <a href="mailto:bakesandcakes@gmail.com">bakesandcakes@gmail.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Good to know</h3>
+          <ul>
+            <li>Custom cakes: order 2 to 3 days ahead.</li>
+            <li>Weddings and large parties: 2 weeks ahead.</li>
+            <li>Eggless options available on request.</li>
+            <li>Delivery within Faridabad.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="https://wa.me/919205081441?text=Hi%20Bakes%20and%20Cakes%2C%20I%20want%20to%20place%20an%20order." class="btn whatsapp-btn">Chat on WhatsApp</a>
+
+  <footer>
+    <p>&copy; 2026 Bakes and Cakes, Faridabad. Baked fresh. Made yours.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
